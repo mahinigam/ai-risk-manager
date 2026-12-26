@@ -1,5 +1,13 @@
 # AI Risk Manager: Fraud-Spike Detector & Abuse-Ring Sentinel
 
+<p align="center">
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-risk-manager-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/ai-risk-manager-light.svg" />
+      <img alt="ai-risk-manager — adaptive editorial SVG plate" src="./assets/ai-risk-manager-light.svg" width="100%" />
+    </picture>
+</p>
+
 **Razorpay AI Buildathon — Track 2 Submission**
 
 ## 1. Problem
